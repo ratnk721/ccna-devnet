@@ -1,0 +1,10 @@
+﻿# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.env
+*.pem
+id_rsa
+id_ed25519

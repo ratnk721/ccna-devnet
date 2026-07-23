@@ -1,0 +1,24 @@
+{
+  "employees": [
+    {
+      "name": "Alice",
+      "age": 25,
+      "role": "Developer",
+      "skills": ["Python", "REST APIs", "Docker"]
+    },
+    {
+      "name": "Bob",
+      "age": 30,
+      "role": "Network Engineer",
+      "skills": ["Cisco", "NX-OS", "SD-WAN"]
+    },
+    {
+      "name": "Charlie",
+      "age": 28,
+      "role": "DevOps Engineer",
+      "skills": ["Linux", "CI/CD", "Kubernetes"]
+    }
+  ],
+  "company": "GigaNetworkers",
+  "location": "India"
+}
